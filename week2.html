@@ -103,4 +103,253 @@
     }
 
     .profile img{
-      width: 22
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 15px;
+      border: 5px solid #ef233c;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    .profile-info h3 {
+      font-size: 24px;
+      color: #2b2d42;
+      margin-bottom: 10px;
+    }
+
+    .profile-info p {
+      margin-bottom: 8px;
+    }
+
+    .info-label {
+      font-weight: 500;
+      color: #d90429;
+    }
+
+    /* ===== Skills ===== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 15px;
+    }
+
+    .skill-card {
+      background: #f8f9fa;
+      padding: 15px 20px;
+      border-radius: 8px;
+      border-left: 4px solid #ef233c;
+    }
+
+    .skill-card h4 {
+      color: #2b2d42;
+      margin-bottom: 5px;
+    }
+
+    .progress-bar {
+      background: #e9ecef;
+      height: 10px;
+      border-radius: 5px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+
+    .progress {
+      background: #ef233c;
+      height: 100%;
+      width: 40%; /* คะแนนทักษะ 2/5 คิดเป็น 40% */
+    }
+
+    /* ===== Projects ===== */
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-item {
+      background: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .project-item h3 {
+      color: #2b2d42;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .tech-tag {
+      display: inline-block;
+      background: #2b2d42;
+      color: #white;
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-top: 10px;
+      color: #fff;
+    }
+
+    /* ===== Contact ===== */
+    .contact-info p {
+      font-size: 17px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .contact-info a {
+      color: #ef233c;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Footer ===== */
+    footer{
+      background: #2b2d42;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width:768px){
+      .profile{
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav ul{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      header h1{
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>ปริญญา พันธุ์วงศา</h1>
+    <p>นักศึกษา แผนกเทคโนโลยีสารสนเทศ | ปัญญาภิวัฒน์อุดรธานี</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">เกี่ยวกับฉัน</a></li>
+      <li><a href="#skills">ทักษะความสามารถ</a></li>
+      <li><a href="#portfolio">ผลงานที่ผ่านมา</a></li>
+      <li><a href="#contact">ช่องทางการติดต่อ</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>เกี่ยวกับฉัน (About Me)</h2>
+
+      <div class="profile">
+        <div class="profile-img-box">
+          <img src="data:image/jpeg;base64,/92Q/bWUxMDA2MDA2MDBwYXJpbnlhAAAA//2Q==" alt="ปริญญา พันธุ์วงศา">
+        </div>
+
+        <div class="profile-info">
+          <h3>นางสาวปริญญา พันธุ์วงศา</h3>
+          <p><span class="info-label">วันเกิด:</span> 12 มิถุนายน 2547</p>
+          <p><span class="info-label">การศึกษา:</span> ปัญญาภิวัฒน์อุดรธานี</p>
+          <p><span class="info-label">ประสบการณ์ทำงาน:</span> ฝึกปฏิบัติงานจริงที่ร้าน 7-Eleven</p>
+          <p><span class="info-label">เป้าหมายในอนาคต:</span> พนักงานบริษัทเอกชนในสายงานเทคโนโลยีสารสนเทศ</p>
+          <p>สวัสดีค่ะ นี่คือเว็บไซต์ส่วนตัวของปริญญา รวบรวมข้อมูลส่วนตัว ทักษะทางด้านไอที และผลงานในระหว่างการศึกษาค่ะ</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>ทักษะความสามารถ (Skills)</h2>
+      <p style="margin-bottom: 15px; color: #666;">ความเชี่ยวชาญพื้นฐานทางด้านการพัฒนาเว็บและระบบเครือข่าย (ระดับคอมพิวเตอร์และแล็บปฏิบัติการ)</p>
+      
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>HTML / CSS / JavaScript</h4>
+          <p style="font-size: 13px; color: #666;">ระดับ 2/5 (พื้นฐานการทำโครงสร้างและหน้ากากเว็บ)</p>
+          <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+        <div class="skill-card">
+          <h4>Java Programming</h4>
+          <p style="font-size: 13px; color: #666;">ระดับ 2/5 (แนวคิดและไวยากรณ์ภาษาพื้นฐาน)</p>
+          <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+        <div class="skill-card">
+          <h4>Computer Network & MikroTik</h4>
+          <p style="font-size: 13px; color: #666;">ระดับ 2/5 (การตั้งค่าอุปกรณ์และจัดสรรเครือข่ายแล็บ)</p>
+          <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+        <div class="skill-card">
+          <h4>Windows Server & Linux</h4>
+          <p style="font-size: 13px; color: #666;">ระดับ 2/5 (คำสั่งพื้นฐานและการใช้งานระบบปฏิบัติการ)</p>
+          <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+        <div class="skill-card">
+          <h4>Database System</h4>
+          <p style="font-size: 13px; color: #666;">ระดับ 2/5 (การจัดการฐานข้อมูลและสืบค้นข้อมูลเบื้องต้น)</p>
+          <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>ผลงานที่ผ่านมา (Portfolio / Projects)</h2>
+      <div class="project-list">
+        <div class="project-item">
+          <h3>1. เว็บไซต์แนะนำตัวส่วนตัว</h3>
+          <p>พัฒนาหน้าเว็บด้วย HTML และ CSS เพื่อนำเสนอประวัติและช่องทางการติดต่อของตนเอง</p>
+          <span class="tech-tag">HTML / CSS</span>
+        </div>
+        <div class="project-item">
+          <h3>2. ระบบจองห้องปฏิบัติการ (แบบจำลอง)</h3>
+          <p>ทดลองออกแบบหน้ากากโปรแกรมและ Logic โครงสร้างระบบจองห้องผ่านภาษาระดับสูง</p>
+          <span class="tech-tag">Java / Database</span>
+        </div>
+        <div class="project-item">
+          <h3>3. ระบบร้านค้าออนไลน์เสมือนจริง</h3>
+          <p>ระบบตะกร้าสินค้าอย่างง่ายที่มีการคำนวณและเลือกสินค้าเบื้องต้นบนหน้าเว็บ Frontend</p>
+          <span class="tech-tag">JavaScript / Responsive</span>
+        </div>
+        <div class="project-item">
+          <h3>4. งาน Network Lab & MikroTik</h3>
+          <p>รายงานและโครงงานการทดลองเชื่อมต่อ เครือข่ายเสมือนจริงและการทำ Routing เบื้องต้น</p>
+          <span class="tech-tag">Networking / MikroTik</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>ช่องทางการติดต่อ (Contact)</h2>
+      <div class="contact-info">
+        <p><strong>📧 อีเมล:</strong> <a href="mailto:parinyapun2547@gmail.com">parinyapun2547@gmail.com</a></p>
+        <p><strong>📞 เบอร์โทรศัพท์:</strong> <a href="tel:0840546169">084-0546169</a></p>
+        <p><strong>🌐 Facebook:</strong> <a href="#" target="_blank">Parinya pun</a></p>
+        <p><strong>💬 Line ID:</strong> <span style="color: #ef233c;">orickzzz</span></p>
+        <p><strong>💻 GitHub:</strong> <a href="https://github.com/parinya47" target="_blank">parinya47</a></p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 เว็บไซต์แนะนำตัวเอง | พัฒนาโดย ปริญญา พันธุ์วงศา (ปัญญาภิวัฒน์อุดรธานี)</p>
+  </footer>
+
+</body>
+</html>
